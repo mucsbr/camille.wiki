@@ -1,3 +1,7 @@
+SDK管理服务平台
+https://sdk.caict.ac.cn/official/#/home
+
+
 SDK名称：友盟统计链
 
 公司名称：友盟同欣（北京）科技有限公司
